@@ -4,7 +4,7 @@ Bem-vindo à documentação da interface web do sistema de Gestão de Consultas.
 
 Este projeto é uma Single Page Application (SPA) focada em acessibilidade e usabilidade para o agendamento de consultas médicas e gestão do atendimento em clínicas[cite: 1]. 
 
-## 🛠 Arquitetura e Tecnologias
+## Arquitetura e Tecnologias
 O projeto foi desenvolvido utilizando as ferramentas mais modernas do ecossistema JavaScript[cite: 1]:
 * **Linguagem:** TypeScript
 * **Framework:** React 18
