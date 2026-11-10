@@ -167,7 +167,7 @@ flowchart TD
 
 **Modo simulado** (API sem Stripe): o paciente escolhe Pix (código "copia e cola" de demonstração e "Já paguei") ou cartão (número, nome, validade e CVV, que **não são enviados**). A interface chama `POST /consultas/:id/pagamento` e mostra o comprovante.
 
-**Pagamento no balcão**: a API aceita que a equipe registre o pagamento manualmente (`POST /consultas/:id/pagamento`, que grava `gateway: "Recepção"`). **A interface atual não tem um botão da recepção para isso**; o modal de pagamento só aparece nas telas do paciente.
+**Pagamento no balcão**: a API aceita que a equipe registre o pagamento manualmente (`POST /consultas/:id/pagamento`, que grava `gateway: "Recepção"`). No **Gerenciar consulta** da recepção, uma consulta particular realizada com pagamento pendente mostra a escolha da forma (dinheiro, Pix, cartão de crédito ou débito) e o botão **Registrar pagamento**.
 
 **Lembrete de pagamento**: em Gerenciar consulta, a recepção usa **Lembrar pagamento** para consultas realizadas, particulares e pendentes. O paciente recebe o aviso no portal e por e-mail. Só um lembrete a cada **24 horas**; o botão mostra quando o próximo pode ser enviado.
 

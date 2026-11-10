@@ -56,7 +56,7 @@ Ao registrar "Realizada" de um particular, a interface avisa: "O pagamento foi l
 - Filtro por **especialidade** e botões por **médico** ("Todos os médicos" ou um).
 - Barra de data com dia anterior, próximo dia e **Hoje**.
 - **Computador**: grade com uma coluna por médico e uma linha por horário. Consulta marcada mostra paciente, status e horário (clique abre **Gerenciar consulta**). Horário livre vazio: clique abre o agendamento rápido já preenchido.
-- **Celular**: linha do tempo por horário, com contadores de atendimentos, vagas livres e pessoas "Em Espera". Cada consulta tem o botão **Check-in** (marca a consulta como Confirmada) e "três pontos" para gerenciar; horário vago mostra "Disponível em N consultório(s)". No fim, a "Dica de Atendimento" mostra o próximo paciente.
+- **Celular**: linha do tempo por horário, com contadores de atendimentos, vagas livres e pessoas "Em Espera". Cada consulta tem o botão **Gerenciar** (e os "três pontos"), que abrem o Gerenciar consulta; horário vago mostra "Disponível em N consultório(s)". No fim, a "Dica de Atendimento" mostra o próximo paciente.
 - **Agendar consulta** no topo abre o formulário com a data escolhida.
 
 ## Consultas (`/consultas`)

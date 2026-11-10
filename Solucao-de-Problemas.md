@@ -13,7 +13,7 @@ Problemas comuns e o que fazer.
 2. Para acordar a API antes de usar o site, abra https://clinica-senai-api.onrender.com no navegador e aguarde a resposta.
 3. Se demorar muito mais que isso, a API pode estar fora do ar: confira o painel do Render.
 
-> Atenção: se você abrir o site com a API dormindo e já estiver logado, a verificação da sessão (`GET /auth/me`) falha e o token salvo é apagado. Basta entrar de novo quando a API acordar.
+> Se você abrir o site com a API dormindo e já estiver logado, a interface espera a API acordar (tenta de novo a cada 5 segundos, por até 1 minuto) e mantém a sessão. Se mesmo assim não conectar, recarregue a página depois de alguns instantes.
 
 ## Os convênios não aparecem no cadastro
 

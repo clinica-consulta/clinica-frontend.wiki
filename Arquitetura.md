@@ -132,7 +132,7 @@ sequenceDiagram
     P->>N: hydrated = true (as telas aparecem)
 ```
 
-1. **Sessão.** O token JWT fica no `localStorage` na chave `gestao-consultas-token`. Ao abrir o site, se houver token, a interface chama `GET /auth/me`. Se o token não vale mais, ele é apagado e a pessoa vê a tela de acesso.
+1. **Sessão.** O token JWT fica no `localStorage` na chave `gestao-consultas-token`. Ao abrir o site, se houver token, a interface chama `GET /auth/me`. Se o token não vale mais (a API responde 401/403), ele é apagado e a pessoa vê a tela de acesso. Se a API não responde (por exemplo, acordando no Render), a interface tenta de novo a cada 5 segundos, por até 1 minuto, sem apagar a sessão.
 2. **Login.** `POST /auth/login` devolve `{ token, usuario }`. O token é guardado e a sessão começa (`startSession`).
 3. **`refresh()`.** Busca tudo o que o perfil pode ver, em paralelo, e converte os campos do português da API para o formato da interface. O médico não busca a lista de espera e só o administrador busca `/usuarios` (as outras chamadas recebem uma lista vazia, para que uma resposta 403 não derrube a carga inteira). Veja a lista completa em [Integração com a API](Integracao-com-a-API).
 4. **Alterações.** As ações atualizam a tela na hora (com um id provisório `tmp-...` quando é um cadastro novo), mandam a alteração para a API e, ao terminar (com sucesso ou erro), chamam `refresh()` para sincronizar com o banco. Em caso de erro, aparece um aviso com a mensagem da API.

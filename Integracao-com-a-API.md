@@ -108,7 +108,7 @@ As chamadas que o perfil não pode fazer não são enviadas: a API responderia 4
 | Método e rota | Função | Onde é usado |
 |---|---|---|
 | `POST /consultas` | `createAppointment` | Agendar consulta (paciente), formulário da equipe |
-| `PATCH /consultas/:id/status` | `setAppointmentStatus` | Confirmar, cancelar, Realizada, Não aconteceu, Check-in |
+| `PATCH /consultas/:id/status` | `setAppointmentStatus` | Confirmar (paciente), cancelar, Realizada, Não aconteceu |
 | `PATCH /consultas/:id/remarcar` | `rescheduleAppointment` | Modal Remarcar |
 | `POST /consultas/:id/lembrete` | `sendReminder` | Pedir confirmação |
 | `POST /consultas/lembretes` | `sendAllReminders` | Dashboard, "Pedir confirmações" |
@@ -116,7 +116,7 @@ As chamadas que o perfil não pode fazer não são enviadas: a API responderia 4
 | `GET /pagamentos/config` | `onlinePayment` | Modal de pagamento |
 | `POST /consultas/:id/pagamento/checkout` | `startCheckout` | Modal de pagamento (Stripe) |
 | `POST /consultas/:id/pagamento/verificar` | `verifyPayment` | Modal de pagamento e retorno do redirecionamento |
-| `POST /consultas/:id/pagamento` | `payAppointment` | Modal de pagamento (modo simulado) |
+| `POST /consultas/:id/pagamento` | `payAppointment` | Modal de pagamento (modo simulado) e "Registrar pagamento" da recepção |
 
 ### Cadastros
 
