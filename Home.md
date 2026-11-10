@@ -2,7 +2,7 @@
 
 Wiki da **interface web** da plataforma **Gestão de Consultas**, desenvolvida no Projeto Integrador do SENAI. A interface é o site que pacientes, recepção, médicos e administração usam para agendar e acompanhar consultas. Os dados e as regras de negócio ficam na API REST do projeto (`clinica-backend`); a interface consome essa API com uma sessão autenticada por token.
 
-> Versão documentada: **v1.10.2** (branch `main`).
+> Versão documentada: **v1.11.0** (branch `main`).
 
 ## Links
 

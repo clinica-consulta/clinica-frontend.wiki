@@ -4,6 +4,7 @@ As versões seguem o **versionamento semântico** (`MAIOR.MENOR.CORREÇÃO`). Ca
 
 | Versão | Data | Entregas |
 |---|---|---|
+| [1.11.0](https://github.com/clinica-consulta/clinica-frontend/releases/tag/v1.11.0) | 09/11/2026 | Pagamento no balcão pela recepção, sessão mantida enquanto a API acorda, botão **Gerenciar** no lugar do Check-in, textos corrigidos e bordas sutis nos cards. |
 | [1.10.2](https://github.com/clinica-consulta/clinica-frontend/releases/tag/v1.10.2) | 09/11/2026 | Cadastro no celular rola até o botão **Criar conta**. |
 | [1.10.1](https://github.com/clinica-consulta/clinica-frontend/releases/tag/v1.10.1) | 09/11/2026 | Site responsivo em tablet e celular (menu com nomes curtos no tablet) e área do médico voltando a carregar (sem a chamada da lista de espera). |
 | [1.10.0](https://github.com/clinica-consulta/clinica-frontend/releases/tag/v1.10.0) | 09/11/2026 | Lista de espera por horário (até 5, com alternativa), **Excluir** no lugar de Desativar para médicos e pacientes e convênios no cadastro (com nova tentativa enquanto a API acorda). |
@@ -37,4 +38,4 @@ Todas as releases: https://github.com/clinica-consulta/clinica-frontend/releases
 | `hotfix/X.Y.Z` | Correção urgente no site publicado | `main` | `main` e `develop` |
 | `docs/nome` | Documentação | `develop` | `develop` |
 
-Mensagens de commit no formato `tipo: descrição` (`feat`, `fix`, `docs`, `test`, `chore`). Ao fechar uma versão, a release atualiza o campo `version` do `package.json` (hoje `1.10.2`).
+Mensagens de commit no formato `tipo: descrição` (`feat`, `fix`, `docs`, `test`, `chore`). Ao fechar uma versão, a release atualiza o campo `version` do `package.json` (hoje `1.11.0`).
